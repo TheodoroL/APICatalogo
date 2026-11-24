@@ -1,0 +1,301 @@
+17/11/2026 14:55:19 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+17/11/2026 14:55:19 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+17/11/2026 14:55:19 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+17/11/2026 14:55:19 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+17/11/2026 14:55:25 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+17/11/2026 14:55:25 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+17/11/2026 14:55:32 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+17/11/2026 14:57:42 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+17/11/2026 14:57:42 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+17/11/2026 14:57:42 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+17/11/2026 14:57:42 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+17/11/2026 14:57:46 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+17/11/2026 14:57:47 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+17/11/2026 14:58:02 - Error - Microsoft.EntityFrameworkCore.Database.Command - Failed executing DbCommand (32ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+17/11/2026 14:58:02 - Error - Microsoft.EntityFrameworkCore.Query - An exception occurred while iterating over the results of a query for context type 'APICatalogo.Data.AppDataContext'.
+MySqlConnector.MySqlException (0x80004005): Table 'estudo.Categorias' doesn't exist
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsync(IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 894
+   at MySqlConnector.Core.ResultSet.ReadResultSetHeaderAsync(IOBehavior ioBehavior) in /_/src/MySqlConnector/Core/ResultSet.cs:line 37
+   at MySqlConnector.MySqlDataReader.ActivateResultSet(CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 130
+   at MySqlConnector.MySqlDataReader.InitAsync(CommandListPosition commandListPosition, ICommandPayloadCreator payloadCreator, IDictionary`2 cachedProcedures, IMySqlCommand command, CommandBehavior behavior, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 483
+   at MySqlConnector.Core.CommandExecutor.ExecuteReaderAsync(CommandListPosition commandListPosition, ICommandPayloadCreator payloadCreator, CommandBehavior behavior, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/CommandExecutor.cs:line 56
+   at MySqlConnector.MySqlCommand.ExecuteReaderAsync(CommandBehavior behavior, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlCommand.cs:line 357
+   at MySqlConnector.MySqlCommand.ExecuteDbDataReader(CommandBehavior behavior) in /_/src/MySqlConnector/MySqlCommand.cs:line 290
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+17/11/2026 14:58:02 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+17/11/2026 14:58:13 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+17/11/2026 14:58:14 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+17/11/2026 14:58:14 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+17/11/2026 14:58:14 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+17/11/2026 14:58:14 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+17/11/2026 14:58:28 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+17/11/2026 14:58:59 - Error - Microsoft.EntityFrameworkCore.Database.Command - Failed executing DbCommand (31ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+17/11/2026 14:58:59 - Error - Microsoft.EntityFrameworkCore.Query - An exception occurred while iterating over the results of a query for context type 'APICatalogo.Data.AppDataContext'.
+MySqlConnector.MySqlException (0x80004005): Table 'estudo.Categorias' doesn't exist
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsync(IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 894
+   at MySqlConnector.Core.ResultSet.ReadResultSetHeaderAsync(IOBehavior ioBehavior) in /_/src/MySqlConnector/Core/ResultSet.cs:line 37
+   at MySqlConnector.MySqlDataReader.ActivateResultSet(CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 130
+   at MySqlConnector.MySqlDataReader.InitAsync(CommandListPosition commandListPosition, ICommandPayloadCreator payloadCreator, IDictionary`2 cachedProcedures, IMySqlCommand command, CommandBehavior behavior, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 483
+   at MySqlConnector.Core.CommandExecutor.ExecuteReaderAsync(CommandListPosition commandListPosition, ICommandPayloadCreator payloadCreator, CommandBehavior behavior, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/CommandExecutor.cs:line 56
+   at MySqlConnector.MySqlCommand.ExecuteReaderAsync(CommandBehavior behavior, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlCommand.cs:line 357
+   at MySqlConnector.MySqlCommand.ExecuteDbDataReader(CommandBehavior behavior) in /_/src/MySqlConnector/MySqlCommand.cs:line 290
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+17/11/2026 14:58:59 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+17/11/2026 14:59:06 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+17/11/2026 15:05:04 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='estudo' AND TABLE_NAME='__EFMigrationsHistory';
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (26ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+CREATE TABLE `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='estudo' AND TABLE_NAME='__EFMigrationsHistory';
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20260625190243_MigracaoInicial'.
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+CREATE TABLE `Categorias` (
+    `CategoriaId` int NOT NULL AUTO_INCREMENT,
+    `Nome` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK_Categorias` PRIMARY KEY (`CategoriaId`)
+) CHARACTER SET=utf8mb4;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (35ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+CREATE TABLE `Produtos` (
+    `ProdutoId` int NOT NULL AUTO_INCREMENT,
+    `Nome` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Descricao` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Preco` decimal(65,30) NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Estoque` float NOT NULL,
+    `CategoriaId` int NOT NULL,
+    `DataCadastro` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Produtos` PRIMARY KEY (`ProdutoId`),
+    CONSTRAINT `FK_Produtos_Categorias_CategoriaId` FOREIGN KEY (`CategoriaId`) REFERENCES `Categorias` (`CategoriaId`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+CREATE INDEX `IX_Produtos_CategoriaId` ON `Produtos` (`CategoriaId`);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260625190243_MigracaoInicial', '8.0.28');
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20260625194551_AjustesTabelas'.
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (48ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Produtos` MODIFY COLUMN `Preco` decimal(10,2) NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (46ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Produtos` MODIFY COLUMN `Nome` varchar(80) CHARACTER SET utf8mb4 NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (66ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Produtos` MODIFY COLUMN `ImageUrl` varchar(300) CHARACTER SET utf8mb4 NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (74ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Produtos` MODIFY COLUMN `Descricao` varchar(300) CHARACTER SET utf8mb4 NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (54ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Categorias` MODIFY COLUMN `Nome` varchar(80) CHARACTER SET utf8mb4 NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (130ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `Categorias` MODIFY COLUMN `ImageUrl` varchar(300) CHARACTER SET utf8mb4 NOT NULL;
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260625194551_AjustesTabelas', '8.0.28');
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20260625195223_PopularCategorias'.
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO Categorias(Nome, ImageUrl) VALUES('Bebidas','bebidas.png')
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO Categorias(Nome, ImageUrl) VALUES('Lanches','lanches.png')
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO Categorias(Nome, ImageUrl) VALUES('Sobremesas','sobremesas.png')
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260625195223_PopularCategorias', '8.0.28');
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20260625195252_PopularProdutos'.
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Coca-Cola', 'Refrigerante de cola', 5.99, 'coca-cola.png', 100, NOW(), 1);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Roladinho de presunto', 'Lanche de presunto', 4.30, 'roladinho_presunto.png', 100, NOW(), 2);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Pudim', 'Doce de pudim', 9.99, 'pudim.png', 100, NOW(), 3);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260625195252_PopularProdutos', '8.0.28');
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20260625202401_AtualizarOPopularProduto'.
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Coca-Cola', 'Refrigerante de cola', 5.99, 'coca-cola.png', 100, NOW(), 1);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Roladinho de presunto', 'Lanche de presunto', 4.30, 'roladinho_presunto.png', 100, NOW(), 2);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+
+                INSERT INTO Produtos(Nome, Descricao, Preco, ImageUrl, Estoque, DataCadastro, CategoriaId) 
+                VALUES('Pudim', 'Doce de pudim', 9.99, 'pudim.png', 100, NOW(), 3);
+17/11/2026 15:05:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20260625202401_AtualizarOPopularProduto', '8.0.28');
+17/11/2026 15:05:49 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+17/11/2026 15:05:49 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+17/11/2026 15:05:49 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+17/11/2026 15:05:49 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+17/11/2026 15:06:01 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+17/11/2026 15:06:01 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+17/11/2026 15:06:20 - Error - Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware - An unhandled exception has occurred while executing the request.
+17/11/2026 15:06:41 - Error - Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware - An unhandled exception has occurred while executing the request.
+17/11/2026 15:06:43 - Error - Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware - An unhandled exception has occurred while executing the request.
+17/11/2026 15:06:46 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+17/11/2026 15:06:47 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+17/11/2026 15:06:47 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+17/11/2026 15:06:47 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+17/11/2026 15:06:47 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+17/11/2026 15:06:55 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+17/11/2026 15:06:55 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+17/11/2026 15:07:14 - Error - Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware - An unhandled exception has occurred while executing the request.
+17/11/2026 15:07:47 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (28ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+17/11/2026 15:07:54 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuting
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:07:59
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  True
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+17/11/2026 15:07:59 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `p`.`ProdutoId`, `p`.`CategoriaId`, `p`.`DataCadastro`, `p`.`Descricao`, `p`.`Estoque`, `p`.`ImageUrl`, `p`.`Nome`, `p`.`Preco`
+FROM `Produtos` AS `p`
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuted
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:07:59
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  200
+17/11/2026 15:07:59 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+17/11/2026 15:08:15 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+20/11/2026 15:27:20 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+20/11/2026 15:27:20 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+20/11/2026 15:27:20 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+20/11/2026 15:27:20 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+20/11/2026 15:27:26 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+20/11/2026 15:28:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (48ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+WHERE `c`.`CategoriaId` = @__id_0
+LIMIT 1
+20/11/2026 15:28:37 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+20/11/2026 15:28:58 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+20/11/2026 15:29:02 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+20/11/2026 15:30:23 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuting
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:32:05
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  True
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:32:05 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+20/11/2026 15:32:05 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `p`.`ProdutoId`, `p`.`CategoriaId`, `p`.`DataCadastro`, `p`.`Descricao`, `p`.`Estoque`, `p`.`ImageUrl`, `p`.`Nome`, `p`.`Preco`
+FROM `Produtos` AS `p`
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuted
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:32:05
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  200
+20/11/2026 15:32:05 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:32:44 - Error - Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware - An unhandled exception has occurred while executing the request.
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuting
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:33:10
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  True
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:10 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `p`.`ProdutoId`, `p`.`CategoriaId`, `p`.`DataCadastro`, `p`.`Descricao`, `p`.`Estoque`, `p`.`ImageUrl`, `p`.`Nome`, `p`.`Preco`
+FROM `Produtos` AS `p`
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuted
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:33:10
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  200
+20/11/2026 15:33:10 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:32 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+20/11/2026 15:33:33 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+20/11/2026 15:33:33 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+20/11/2026 15:33:33 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+20/11/2026 15:33:33 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+20/11/2026 15:33:44 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+20/11/2026 15:33:45 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+20/11/2026 15:33:50 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuting
+20/11/2026 15:33:50 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:50 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:33:50
+20/11/2026 15:33:50 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  True
+20/11/2026 15:33:50 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:51 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (26ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `p`.`ProdutoId`, `p`.`CategoriaId`, `p`.`DataCadastro`, `p`.`Descricao`, `p`.`Estoque`, `p`.`ImageUrl`, `p`.`Nome`, `p`.`Preco`
+FROM `Produtos` AS `p`
+20/11/2026 15:33:51 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuted
+20/11/2026 15:33:51 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:33:51 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:33:51
+20/11/2026 15:33:51 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  200
+20/11/2026 15:33:51 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:35:30 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+20/11/2026 15:35:34 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+20/11/2026 15:35:34 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+20/11/2026 15:35:34 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+20/11/2026 15:35:34 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+20/11/2026 15:35:40 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+20/11/2026 15:35:41 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+20/11/2026 15:37:33 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+20/11/2026 15:37:33 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+20/11/2026 15:37:33 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+20/11/2026 15:37:33 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+20/11/2026 15:37:38 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+20/11/2026 15:37:38 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuting
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:38:02
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  True
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:38:02 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (26ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `p`.`ProdutoId`, `p`.`CategoriaId`, `p`.`DataCadastro`, `p`.`Descricao`, `p`.`Estoque`, `p`.`ImageUrl`, `p`.`Nome`, `p`.`Preco`
+FROM `Produtos` AS `p`
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - Executando -> OnActionExecuted
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - 15:38:02
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ModelState :  200
+20/11/2026 15:38:02 - Information - APICatalogo.Filters.ApiLoggingFilter - ##################################################
+20/11/2026 15:38:10 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+20/11/2026 15:38:13 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+20/11/2026 15:38:13 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+20/11/2026 15:38:13 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+20/11/2026 15:38:13 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+20/11/2026 15:38:22 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+20/11/2026 15:38:22 - Warning - LuckyPennySoftware.AutoMapper.License - You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+23/11/2026 21:54:19 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...

@@ -5,8 +5,8 @@ namespace APICatalogo.Interface;
 
 public interface ICategoriaRepository : IRepository<Categoria>
 {
-    public PagedList<Categoria> GetCategorias(CategoriasParameters categoriasParameters);
-    public PagedList<Categoria> GetCategoriasFiltroNome(CategoriasFiltroNome categoriasFiltroNome);
-    IEnumerable<Categoria> GetCategoriasProdutos();
+    public Task <PagedList<Categoria>> GetCategoriasAsync(CategoriasParameters categoriasParameters);
+    public Task <PagedList<Categoria>> GetCategoriasFiltroNomeAsync(CategoriasFiltroNome categoriasFiltroNome);
+    public Task<IEnumerable<Categoria>> GetCategoriasProdutosAsync();
 
 }

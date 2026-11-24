@@ -13,18 +13,20 @@ public class ProdutoRepository : Repository<Produto>, IProdutoRepository
 
     }
 
-    public PagedList<Produto> GetProdutos(ProdutoParameters produtoParameters)
+    public async Task <PagedList<Produto>> GetProdutosAsync(ProdutoParameters produtoParameters)
     {
-        var produtos = GetAll().OrderBy(p => p.ProdutoId).AsQueryable();
+        var produtos = await GetAllAsync();
+        
+        var produtosOrdenados = produtos.OrderBy(p => p.ProdutoId).AsQueryable();
 
-        var produtosOrdenados = PagedList<Produto>.ToPagedList(produtos, produtoParameters.PageNumber, produtoParameters.PageSize);
+        var resultado = PagedList<Produto>.ToPagedList(produtosOrdenados, produtoParameters.PageNumber, produtoParameters.PageSize);
 
-        return produtosOrdenados;
+        return resultado;
     }
 
-    public PagedList<Produto> GetProdutosFiltroPreco(ProdutoFiltroPreco produtoFiltroPreco)
+    public async Task<PagedList<Produto>> GetProdutosFiltroPreco(ProdutoFiltroPreco produtoFiltroPreco)
     {
-        var produtos = GetAll().AsQueryable();
+        var produtos = await GetAllAsync();
 
         if (!produtoFiltroPreco.Preco.HasValue && string.IsNullOrEmpty(produtoFiltroPreco.PrecoCriterio))
             throw new NotImplementedException();
@@ -40,7 +42,7 @@ public class ProdutoRepository : Repository<Produto>, IProdutoRepository
             produtos = produtos.Where(p => p.Preco == produtoFiltroPreco.Preco);
 
 
-        var produtosOrdenados = PagedList<Produto>.ToPagedList(produtos, produtoFiltroPreco.PageNumber, produtoFiltroPreco.PageSize);
+        var produtosOrdenados = PagedList<Produto>.ToPagedList(produtos.AsQueryable(), produtoFiltroPreco.PageNumber, produtoFiltroPreco.PageSize);
 
         return produtosOrdenados;
     }

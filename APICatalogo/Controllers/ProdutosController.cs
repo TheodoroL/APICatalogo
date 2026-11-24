@@ -23,17 +23,17 @@ public class ProdutosController : ControllerBase
     }
 
     [HttpGet("pagination")]
-    public ActionResult<IEnumerable<ProdutoDTO>> GetProdutosPaginacaoAsync([FromQuery] ProdutoParameters produtosParameters)
+    public async Task<ActionResult<IEnumerable<ProdutoDTO>>> GetProdutosPaginacaoAsync([FromQuery] ProdutoParameters produtosParameters)
     {
-        var produtos = _unitOfWork.ProdutoRepository.GetProdutos(produtosParameters);
+        var produtos = await _unitOfWork.ProdutoRepository.GetProdutosAsync(produtosParameters);
         return ObterProdutos(produtos);
     }
 
     //paginação com filtro de preço
     [HttpGet("filter/preco/pagination")]
-    public ActionResult<IEnumerable<ProdutoDTO>> GetProdutoFiltroPreco([FromQuery] ProdutoFiltroPreco produtoFiltroPreco)
+    public async Task<ActionResult<IEnumerable<ProdutoDTO>>> GetProdutoFiltroPreco([FromQuery] ProdutoFiltroPreco produtoFiltroPreco)
     {
-        var produtos = _unitOfWork.ProdutoRepository.GetProdutosFiltroPreco(produtoFiltroPreco);
+        var produtos = await _unitOfWork.ProdutoRepository.GetProdutosFiltroPreco(produtoFiltroPreco);
 
         return ObterProdutos(produtos);
 
@@ -60,9 +60,9 @@ public class ProdutosController : ControllerBase
 
     [HttpGet]
     [ServiceFilter(typeof(ApiLoggingFilter))]
-    public ActionResult<IEnumerable<ProdutoDTO>> GetProdutosAsync()
+    public async Task<ActionResult<IEnumerable<ProdutoDTO>>> GetProdutosAsync()
     {
-        var produtos = _unitOfWork.ProdutoRepository.GetAll();
+        var produtos = await _unitOfWork.ProdutoRepository.GetAllAsync();
 
         if (produtos is null) BadRequest();
 
@@ -72,9 +72,9 @@ public class ProdutosController : ControllerBase
     }
 
     [HttpGet("{id:int:min(1)}", Name = "ObterProduto")]
-    public ActionResult<ProdutoDTO> GetProdutoAsync(int id)
+    public async Task<ActionResult<ProdutoDTO>> GetProdutoAsync(int id)
     {
-        var produto = _unitOfWork.ProdutoRepository.Get(p => p.ProdutoId == id);
+        var produto = await _unitOfWork.ProdutoRepository.GetAsync(p => p.ProdutoId == id);
 
         if (produto == null) return NotFound(new { message = "produto não encontrado" });
 
@@ -85,12 +85,12 @@ public class ProdutosController : ControllerBase
 
 
     [HttpPatch("{id:int}/updatePartial")]
-    public ActionResult<ProdutoDTOUpdateResponse> Atualizar(int id, JsonPatchDocument<ProdutoDTOUpdateRequest> patchProdutoDTO)
+    public async Task<ActionResult<ProdutoDTOUpdateResponse>> Atualizar(int id, JsonPatchDocument<ProdutoDTOUpdateRequest> patchProdutoDTO)
     {
         if (patchProdutoDTO is null || id <= 0)
             return BadRequest();
 
-        var produto = _unitOfWork.ProdutoRepository.Get(c => c.ProdutoId == id);
+        var produto = await _unitOfWork.ProdutoRepository.GetAsync(c => c.ProdutoId == id);
         if (produto is null)
             return NotFound();
 
@@ -105,7 +105,7 @@ public class ProdutosController : ControllerBase
         _mapper.Map(produtoUpdateRequest, produto);
 
         _unitOfWork.ProdutoRepository.Update(produto);
-        _unitOfWork.Commit();
+        await _unitOfWork.CommitAsync();
 
         var produtoUpdateResponse = _mapper.Map<ProdutoDTOUpdateResponse>(produto);
 
@@ -144,9 +144,9 @@ public class ProdutosController : ControllerBase
     }
 
     [HttpDelete("{id}")]
-    public ActionResult DeleteProduto(int id)
+    public async Task <ActionResult> DeleteProduto(int id)
     {
-        var produto = _unitOfWork.ProdutoRepository.Get(p => p.ProdutoId == id);
+        var produto = await _unitOfWork.ProdutoRepository.GetAsync(p => p.ProdutoId == id);
 
         if (produto is null) return NotFound(new { message = "produto não encontrado" });
 

@@ -39,10 +39,7 @@ public class UnitOfWork : IUnitOfWork
         _context = context;
     }
 
-    public void Commit()
-    {
-        _context.SaveChanges();
-    }
+    public async Task CommitAsync() => await _context.SaveChangesAsync();
     public void Dispose()
     {
         //faz endo a liberação de recursos do contexto, liberando memória e fechando conexões com o banco de dados

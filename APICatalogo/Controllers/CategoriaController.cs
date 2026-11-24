@@ -41,17 +41,17 @@ public class CategoriaController : ControllerBase
 
 
     [HttpGet("pagination")]
-    public ActionResult<IEnumerable<CategoriaDTO>> GetCategoriasPaginacaoAsync([FromQuery] CategoriasParameters categoriasParameters)
+    public async Task <ActionResult<IEnumerable<CategoriaDTO>>> GetCategoriasPaginacaoAsync([FromQuery] CategoriasParameters categoriasParameters)
     {
-        var categorias = _unitOfWork.CategoriaRepository.GetCategorias(categoriasParameters);
+        var categorias = await _unitOfWork.CategoriaRepository.GetCategoriasAsync(categoriasParameters);
 
         return ObterCategorias(categorias);
     }
 
     [HttpGet("filter/nome/pagination")]
-    public ActionResult<IEnumerable<CategoriaDTO>> GetCategoriasFiltroNome([FromQuery] CategoriasFiltroNome categoriasFiltroNome)
+    public async Task<ActionResult<IEnumerable<CategoriaDTO>>> GetCategoriasFiltroNome([FromQuery] CategoriasFiltroNome categoriasFiltroNome)
     {
-        var categorias = _unitOfWork.CategoriaRepository.GetCategoriasFiltroNome(categoriasFiltroNome);
+        var categorias = await _unitOfWork.CategoriaRepository.GetCategoriasFiltroNomeAsync(categoriasFiltroNome);
 
         return ObterCategorias(categorias);
     }
@@ -76,18 +76,23 @@ public class CategoriaController : ControllerBase
     }
 
     [HttpGet("produtos")]
-    public ActionResult GetCategoriasProdutos() => Ok(_unitOfWork.CategoriaRepository.GetCategoriasProdutos());
+    public async Task<ActionResult> GetCategoriasProdutos() => Ok( await _unitOfWork.CategoriaRepository.GetCategoriasProdutosAsync());
 
 
     [HttpGet]
-    public ActionResult<IEnumerable<CategoriaDTO>> GetCategorias() => Ok(_unitOfWork.CategoriaRepository.GetAll().ToCategoriaDTOList());
+    public async Task<ActionResult<IEnumerable<CategoriaDTO>>> GetCategorias()
+    {
+        var  categorias = await _unitOfWork.CategoriaRepository.GetAllAsync();
+        var  categoriasDTO = categorias.ToCategoriaDTOList();
+        return Ok(categoriasDTO);
+    }
 
 
     [HttpGet("{id:int}", Name = "ObterCategoria")]
 
-    public ActionResult<CategoriaDTO> GetCategoria(int id)
+    public async Task<ActionResult<CategoriaDTO>> GetCategoria(int id)
     {
-        var categoria = _unitOfWork.CategoriaRepository.Get(c => c.CategoriaId == id);
+        var categoria = await _unitOfWork.CategoriaRepository.GetAsync(c => c.CategoriaId == id);
         if (categoria is null) return NotFound();
 
         var categoriaDTO = categoria.ToCategoriaDTO();
@@ -119,9 +124,9 @@ public class CategoriaController : ControllerBase
 
 
     [HttpDelete("{id:int}")]
-    public ActionResult<CategoriaDTO> DeleteCategoria(int id)
+    public async Task<ActionResult<CategoriaDTO>> DeleteCategoria(int id)
     {
-        var categoria = _unitOfWork.CategoriaRepository.Get(c => c.CategoriaId == id);
+        var categoria = await _unitOfWork.CategoriaRepository.GetAsync(c => c.CategoriaId == id);
 
         if (categoria is null) return NotFound();
 
