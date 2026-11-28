@@ -17,8 +17,9 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-
-// Adicionando o CustomLoggerProvider com configuração personalizada
+// adicionando Auth JWT
+builder.Services.AddAuthentication("Bearer").AddJwtBearer();
+// Adicionando o CustomLoggerProvider com configuraï¿½ï¿½o personalizada
 builder.Logging.AddProvider(new CustomLoggerProvider(new CustomLoggerProviderConfiguration()
 {
     LogLevel = LogLevel.Information,
@@ -73,7 +74,7 @@ if (app.Environment.IsDevelopment())
 
 
 app.UseHttpsRedirection();
-
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();

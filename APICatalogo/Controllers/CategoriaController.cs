@@ -5,6 +5,7 @@ using APICatalogo.Mapping;
 using APICatalogo.Models;
 using APICatalogo.Pagination;
 using APICatalogo.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
 
@@ -41,6 +42,7 @@ public class CategoriaController : ControllerBase
 
 
     [HttpGet("pagination")]
+    [Authorize]
     public async Task <ActionResult<IEnumerable<CategoriaDTO>>> GetCategoriasPaginacaoAsync([FromQuery] CategoriasParameters categoriasParameters)
     {
         var categorias = await _unitOfWork.CategoriaRepository.GetCategoriasAsync(categoriasParameters);

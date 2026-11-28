@@ -299,3 +299,45 @@ FROM `Produtos` AS `p`
 23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
 23/11/2026 21:53:57 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
 23/11/2026 21:54:19 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+28/11/2026 14:49:55 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:49:55 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:49:55 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:49:55 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:50:28 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+28/11/2026 14:50:30 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (68ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
+28/11/2026 14:50:52 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+28/11/2026 14:51:05 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:51:05 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:51:05 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:51:05 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:51:46 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:51:46 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:51:46 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:51:46 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:51:54 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:51:54 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:51:54 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:51:54 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:52:00 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+28/11/2026 14:54:22 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:54:22 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:54:22 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:54:22 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:54:31 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+28/11/2026 14:55:00 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+28/11/2026 14:55:02 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 14:55:02 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 14:55:02 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 14:55:02 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 14:55:11 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+28/11/2026 15:49:35 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+28/11/2026 15:49:40 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+28/11/2026 15:49:40 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+28/11/2026 15:49:40 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+28/11/2026 15:49:40 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+28/11/2026 15:49:48 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+28/11/2026 15:49:49 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (34ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `c`.`CategoriaId`, `c`.`ImageUrl`, `c`.`Nome`
+FROM `Categorias` AS `c`
