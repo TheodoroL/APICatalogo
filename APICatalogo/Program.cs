@@ -7,6 +7,7 @@ using APICatalogo.Loggin;
 using APICatalogo.Mapping;
 using APICatalogo.Repository;
 using APICatalogo.Services;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -30,13 +31,15 @@ builder.Services.AddControllers().AddJsonOptions(options =>
     options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
 });
 
+builder.Services.AddIdentity<IdentityUser, IdentityRole>()
+    .AddEntityFrameworkStores<AppDataContext>()
+    .AddDefaultTokenProviders();
+
 string mysqlConection = builder.Configuration.GetConnectionString("DefaultConnection")!;
 
 builder.Services.AddDbContext<AppDataContext>(options =>
 {
-    options.UseMySql(mysqlConection,
-        ServerVersion.AutoDetect(mysqlConection)
-        );
+    options.UseMySQL(mysqlConection);
 });
 
 
