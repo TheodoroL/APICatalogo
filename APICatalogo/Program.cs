@@ -6,6 +6,7 @@ using APICatalogo.Filters;
 using APICatalogo.Interface;
 using APICatalogo.Loggin;
 using APICatalogo.Mapping;
+using APICatalogo.Models;
 using APICatalogo.Repository;
 using APICatalogo.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -55,7 +56,7 @@ builder.Services.AddControllers().AddJsonOptions(options =>
     options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
 });
 
-builder.Services.AddIdentity<IdentityUser, IdentityRole>()
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
     .AddEntityFrameworkStores<AppDataContext>()
     .AddDefaultTokenProviders();
 

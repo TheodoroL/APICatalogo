@@ -524,3 +524,29 @@ SELECT RELEASE_LOCK('__EFMigrationsLock');
 03/12/2026 11:30:54 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
 03/12/2026 11:30:54 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
 03/12/2026 11:30:54 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+03/12/2026 14:26:10 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+03/12/2026 14:29:23 - Information - Microsoft.EntityFrameworkCore.Migrations - Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+03/12/2026 14:29:23 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT GET_LOCK('__EFMigrationsLock',-1);
+03/12/2026 14:29:23 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) NOT NULL,
+    `ProductVersion` varchar(32) NOT NULL,
+    PRIMARY KEY (`MigrationId`)
+);
+03/12/2026 14:29:23 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='estudo' AND TABLE_NAME='__EFMigrationsHistory';
+03/12/2026 14:29:23 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Migrations - Applying migration '20261203182853_AjusteApplicationUser'.
+03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (54ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `AspNetUsers` ADD `RefresToken` longtext NOT NULL;
+03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (41ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+ALTER TABLE `AspNetUsers` ADD `RefreshTokenExpiryTime` datetime(6) NOT NULL DEFAULT '0001-01-01 00:00:00.000000';
+03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20261203182853_AjusteApplicationUser', '10.0.15');
+03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT RELEASE_LOCK('__EFMigrationsLock');

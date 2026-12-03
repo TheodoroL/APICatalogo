@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace APICatalogo.Data;
 
-public class AppDataContext : IdentityDbContext
+public class AppDataContext : IdentityDbContext<ApplicationUser>
 {
     public AppDataContext(DbContextOptions<AppDataContext> options) : base(options)
     {
@@ -13,4 +13,10 @@ public class AppDataContext : IdentityDbContext
 
     public DbSet<Categoria> Categorias { get; set; }
     public DbSet<Produto> Produtos { get; set; }
+
+
+    protected override void OnModelCreating(ModelBuilder builder)
+    {
+        base.OnModelCreating(builder);
+    }
 }
