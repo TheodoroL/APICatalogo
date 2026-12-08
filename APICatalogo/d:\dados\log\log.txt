@@ -550,3 +550,8 @@ INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
 VALUES ('20261203182853_AjusteApplicationUser', '10.0.15');
 03/12/2026 14:29:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
 SELECT RELEASE_LOCK('__EFMigrationsLock');
+08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+08/12/2026 18:12:04 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...

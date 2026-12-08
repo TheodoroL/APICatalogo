@@ -1,4 +1,4 @@
-﻿namespace APICatalogo.Services;
+﻿namespace APICatalogo.Interface;
 
 public interface IMeuServicoe
 {

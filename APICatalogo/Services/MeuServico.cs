@@ -1,4 +1,6 @@
-﻿namespace APICatalogo.Services;
+﻿using APICatalogo.Interface;
+
+namespace APICatalogo.Services;
 
 public class MeuServico : IMeuServicoe
 {
