@@ -47,9 +47,33 @@ public class TokenService: ITokenService
         return refreshToken;
         
     }
-
+    
+    // gerar um novo token de acesso com a base do token que foi expirado 
     public ClaimsPrincipal GetPrincipalFromExpiredToken(string token, IConfiguration config)
     {
-        throw new NotImplementedException();
+        var key = config["JWT:SecretKey"] ?? throw new InvalidOperationException("invalid key");
+
+        var tokenValidationParameters = new TokenValidationParameters
+        {
+            ValidateAudience = false,
+            ValidateIssuer = false,
+            ValidateIssuerSigningKey =  true,
+            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(key)),
+            ValidateLifetime = false,
+        };
+
+        var tokenHandler = new JwtSecurityTokenHandler();
+        
+        var principal = tokenHandler.ValidateToken(token, tokenValidationParameters, out  SecurityToken securityToken);
+
+        if (securityToken is not JwtSecurityToken jwtSecurityToken ||
+            !jwtSecurityToken.Header.Alg.Equals(SecurityAlgorithms.HmacSha256, 
+                StringComparison.InvariantCultureIgnoreCase
+                ))
+        {
+            throw new SecurityTokenException("invalid token");
+        }
+        
+        return principal;
     }
 }
