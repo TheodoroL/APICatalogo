@@ -13,17 +13,11 @@ namespace APICatalogo.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
-public class CategoriaController : ControllerBase
+public class CategoriaController(IConfiguration configuration, IUnitOfWork unitOfWork) : ControllerBase
 {
-    private readonly IConfiguration _configuration;
-    private readonly IUnitOfWork _unitOfWork;
+    private readonly IConfiguration _configuration = configuration;
+    private readonly IUnitOfWork _unitOfWork =  unitOfWork;
     //private readonly IMapper _mapper;
-    public CategoriaController(AppDataContext context, IConfiguration configuration, IUnitOfWork unitOfWork)
-    {
-        _configuration = configuration;
-        _unitOfWork = unitOfWork;
-    }
-
 
     [HttpGet("LerArquivoConfiguracao")]
     public ActionResult<string> LerArquivoConfiguracao()

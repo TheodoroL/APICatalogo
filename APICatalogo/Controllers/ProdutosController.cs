@@ -12,15 +12,10 @@ namespace APICatalogo.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
-public class ProdutosController : ControllerBase
+public class ProdutosController(IUnitOfWork unitOfWork, IMapper mapper) : ControllerBase
 {
-    private readonly IUnitOfWork _unitOfWork;
-    private readonly IMapper _mapper;
-    public ProdutosController(IUnitOfWork unitOfWork, IMapper mapper)
-    {
-        _unitOfWork = unitOfWork;
-        _mapper = mapper;
-    }
+    private readonly IUnitOfWork _unitOfWork = unitOfWork;
+    private readonly IMapper _mapper = mapper;
 
     [HttpGet("pagination")]
     public async Task<ActionResult<IEnumerable<ProdutoDTO>>> GetProdutosPaginacaoAsync([FromQuery] ProdutoParameters produtosParameters)

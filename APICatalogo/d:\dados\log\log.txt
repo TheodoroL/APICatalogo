@@ -555,3 +555,9 @@ SELECT RELEASE_LOCK('__EFMigrationsLock');
 08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
 08/12/2026 18:06:13 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
 08/12/2026 18:12:04 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+08/12/2026 20:04:50 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+08/12/2026 20:04:50 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+08/12/2026 20:04:50 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+08/12/2026 20:04:50 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+08/12/2026 20:04:57 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+08/12/2026 20:07:08 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
