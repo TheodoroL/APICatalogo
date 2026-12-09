@@ -561,3 +561,207 @@ SELECT RELEASE_LOCK('__EFMigrationsLock');
 08/12/2026 20:04:50 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
 08/12/2026 20:04:57 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
 08/12/2026 20:07:08 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:14:51 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:14:51 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:14:51 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:14:51 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:14:59 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:15:01 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (248ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:15:31 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:15:40 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:15:41 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:15:41 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:15:41 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:15:41 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:15:48 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:15:50 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (21ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:16:26 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:16:41 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:16:44 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:16:48 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:16:49 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:16:49 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:16:49 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:16:54 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:16:57 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (27ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:18:37 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:18:37 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:18:37 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:18:37 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:18:43 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:18:45 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (23ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:18:58 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:19:03 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:20:03 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:20:56 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:20:59 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:20:59 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:20:59 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:20:59 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:21:12 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:21:14 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (22ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:21:20 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:21:30 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:21:30 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:21:31 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (18ms) [Parameters=[@p0='?' (Size = 255), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = SByte), @p5='?' (DbType = SByte), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 256), @p8='?' (Size = 256), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (DbType = SByte), @p12='?' (Size = 4000), @p13='?' (DbType = DateTime), @p14='?' (Size = 4000), @p15='?' (DbType = SByte), @p16='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+INSERT INTO `AspNetUsers` (`Id`, `AccessFailedCount`, `ConcurrencyStamp`, `Email`, `EmailConfirmed`, `LockoutEnabled`, `LockoutEnd`, `NormalizedEmail`, `NormalizedUserName`, `PasswordHash`, `PhoneNumber`, `PhoneNumberConfirmed`, `RefresToken`, `RefreshTokenExpiryTime`, `SecurityStamp`, `TwoFactorEnabled`, `UserName`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16);
+SELECT ROW_COUNT();
+09/12/2026 10:21:57 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:21:57 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:21:57 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:22:07 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:22:07 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (0ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:22:07 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:24:35 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:24:36 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:24:36 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:24:36 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:24:36 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:24:46 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:24:47 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (18ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:24:48 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:24:48 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:25:01 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+09/12/2026 10:26:09 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:26:09 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:26:09 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:26:09 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:26:22 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:26:28 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (22ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:26:28 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:26:28 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:26:46 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:26:53 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:27:04 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:27:24 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:27:25 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:27:58 - Error - APICatalogo.Filters.ApiExceptionFIlter - Ocorreu uma exceção não tratada.
+09/12/2026 10:30:03 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+09/12/2026 10:30:03 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+09/12/2026 10:30:03 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+09/12/2026 10:30:03 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+09/12/2026 10:30:05 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+09/12/2026 10:30:11 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (29ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:30:11 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@userId='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @userId
+09/12/2026 10:30:12 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`RefresToken`, `a`.`RefreshTokenExpiryTime`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedUserName` = @normalizedUserName
+LIMIT 1
+09/12/2026 10:30:12 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@p16='?' (Size = 255), @p0='?' (DbType = Int32), @p1='?' (Size = 4000), @p17='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (DbType = SByte), @p4='?' (DbType = SByte), @p5='?' (DbType = DateTimeOffset), @p6='?' (Size = 256), @p7='?' (Size = 256), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (DbType = SByte), @p11='?' (Size = 4000), @p12='?' (DbType = DateTime), @p13='?' (Size = 4000), @p14='?' (DbType = SByte), @p15='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+UPDATE `AspNetUsers` SET `AccessFailedCount` = @p0, `ConcurrencyStamp` = @p1, `Email` = @p2, `EmailConfirmed` = @p3, `LockoutEnabled` = @p4, `LockoutEnd` = @p5, `NormalizedEmail` = @p6, `NormalizedUserName` = @p7, `PasswordHash` = @p8, `PhoneNumber` = @p9, `PhoneNumberConfirmed` = @p10, `RefresToken` = @p11, `RefreshTokenExpiryTime` = @p12, `SecurityStamp` = @p13, `TwoFactorEnabled` = @p14, `UserName` = @p15
+WHERE `Id` = @p16 AND `ConcurrencyStamp` = @p17;
+SELECT ROW_COUNT();

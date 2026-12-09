@@ -3,6 +3,7 @@ using System.Security.Claims;
 using APICatalogo.DTOS;
 using APICatalogo.Interface;
 using APICatalogo.Models;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using JwtRegisteredClaimNames = Microsoft.IdentityModel.JsonWebTokens.JwtRegisteredClaimNames;
@@ -64,4 +65,29 @@ public class AuthController(
         
         return Unauthorized();
     }
+
+    [HttpPost("Register")]
+    public async Task<ActionResult> Register([FromBody] RegisterDTO register)
+    {
+        var userExists = await _userManager.FindByNameAsync(register.Username);
+        if (userExists != null)
+            return StatusCode(StatusCodes.Status500InternalServerError,
+                new Response { Status = "Error", Message = "usuário existe!" });
+
+        ApplicationUser user = new()
+        {
+            Email = register.Email,
+            UserName = register.Username,
+            SecurityStamp = Guid.NewGuid().ToString(),
+
+        };
+        var result = await _userManager.CreateAsync(user, register.Password);
+
+        if (!result.Succeeded)
+        {
+            return StatusCode(StatusCodes.Status500InternalServerError, new Response { Status = "Error", Message = result.Errors.First().Description });
+        }
+        return Ok(new Response{Status = "Success", Message = "Usuario criado com sucesso!"});
+    }
+    
 }

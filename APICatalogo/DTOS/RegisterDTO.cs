@@ -8,7 +8,7 @@ public class RegisterDTO
     public string Username { get; set; } = string.Empty;
     [EmailAddress]
     [Required(ErrorMessage ="Informe se o login e senha")]
-    public string EMail { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
     [Required(ErrorMessage ="Informe se o login e senha")]
     public string Password { get; set; } = string.Empty;
     
