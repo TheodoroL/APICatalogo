@@ -89,5 +89,38 @@ public class AuthController(
         }
         return Ok(new Response{Status = "Success", Message = "Usuario criado com sucesso!"});
     }
-    
+
+    [HttpPost("RefreshToken")]
+    public async Task<ActionResult> RefreshToken(TokenDTO token)
+    {
+
+        var accessToken = token.AccessToken ?? throw new ArgumentNullException(nameof(token));
+        
+        var refreshToken = token.RefreshToken ?? throw new ArgumentNullException(nameof(token));
+
+        var principal = _tokenService.GetPrincipalFromExpiredToken(accessToken, _config);
+
+        if (principal == null)
+            return BadRequest("refreshtoken invalido");
+        var username = principal.Identity!.Name;
+
+        var user = await _userManager.FindByNameAsync(username!);
+
+        if (user == null || user.RefresToken != refreshToken || user.RefreshTokenExpiryTime < DateTime.UtcNow)
+            return BadRequest("refreshtoken invalido");
+        
+        var newAccessToken = _tokenService.GenerateAccessToken(principal.Claims.ToList(), _config);
+
+        var newRefreshToken = _tokenService.GenerateRefreshToken();
+
+        user.RefresToken = newRefreshToken;
+        
+        await _userManager.UpdateAsync(user);
+
+        return new ObjectResult(new
+        {
+            AccessToken = new JwtSecurityTokenHandler().WriteToken(newAccessToken),
+            refreshToken = newRefreshToken,
+        });
+    }
 }
