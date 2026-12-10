@@ -938,3 +938,28 @@ VALUES (@p0, @p1);
 SELECT `CategoriaId`
 FROM `Categorias`
 WHERE ROW_COUNT() = 1 AND `CategoriaId` = LAST_INSERT_ID();
+10/12/2026 11:28:06 - Information - Microsoft.Hosting.Lifetime - Application is shutting down...
+10/12/2026 11:42:02 - Information - Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5224
+10/12/2026 11:42:02 - Information - Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+10/12/2026 11:42:02 - Information - Microsoft.Hosting.Lifetime - Hosting environment: Development
+10/12/2026 11:42:02 - Information - Microsoft.Hosting.Lifetime - Content root path: /media/duck/Uso Geral/projetos/APICatalogo/APICatalogo
+10/12/2026 11:42:12 - Warning - Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware - Failed to determine the https port for redirect.
+10/12/2026 11:42:14 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (26ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`ConcurrencyStamp`, `a`.`Name`, `a`.`NormalizedName`
+FROM `AspNetRoles` AS `a`
+WHERE `a`.`NormalizedName` = @normalizedName
+LIMIT 1
+10/12/2026 11:42:14 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`ConcurrencyStamp`, `a`.`Name`, `a`.`NormalizedName`
+FROM `AspNetRoles` AS `a`
+WHERE `a`.`NormalizedName` = @normalizedName
+LIMIT 1
+10/12/2026 11:42:14 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 255), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+INSERT INTO `AspNetRoles` (`Id`, `ConcurrencyStamp`, `Name`, `NormalizedName`)
+VALUES (@p0, @p1, @p2, @p3);
+SELECT ROW_COUNT();
+10/12/2026 11:42:19 - Information - Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`ConcurrencyStamp`, `a`.`Name`, `a`.`NormalizedName`
+FROM `AspNetRoles` AS `a`
+WHERE `a`.`NormalizedName` = @normalizedName
+LIMIT 1
