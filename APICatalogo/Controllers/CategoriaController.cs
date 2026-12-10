@@ -97,24 +97,29 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
     }
 
     [HttpPost]
-    public ActionResult PostCategoria(CategoriaDTO categoriaDTO)
+    public async Task<ActionResult> PostCategoria(CategoriaDTO categoriaDTO)
     {
         if (categoriaDTO is null) return BadRequest();
 
         var categoria = categoriaDTO.ToCategoria();
         var categoriaCriada = _unitOfWork.CategoriaRepository.Create(categoria!);
 
-        return new CreatedAtRouteResult("ObterCategoria", new { id = categoriaCriada.CategoriaId }, categoriaCriada);
+        await _unitOfWork.CommitAsync();
+
+        return new CreatedAtRouteResult("ObterCategoria", new { id = categoriaCriada.CategoriaId }, categoriaCriada.ToCategoriaDTO());
     }
 
     [HttpPut("{id:int}")]
-    public ActionResult PutCategoria(int id, CategoriaDTO categoriaDTO)
+    public async Task<ActionResult> PutCategoria(int id, CategoriaDTO categoriaDTO)
     {
         if (id != categoriaDTO.CategoriaId) return BadRequest();
 
         var categoria = categoriaDTO.ToCategoria();
 
         var categoriaAtualizada = _unitOfWork.CategoriaRepository.Update(categoria!);
+
+        await _unitOfWork.CommitAsync();
+
         return Ok(categoriaAtualizada.ToCategoriaDTO());
     }
 
@@ -127,6 +132,8 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
         if (categoria is null) return NotFound();
 
         _unitOfWork.CategoriaRepository.Delete(categoria);
+
+        await _unitOfWork.CommitAsync();
 
         return Ok(categoria.ToCategoriaDTO());
     }

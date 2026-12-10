@@ -13,6 +13,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,8 +22,54 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
-// adicionando Auth JWT
+builder.Services.AddSwaggerGen(c =>
+{
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "APICatalogo", Version = "v1" });
+
+    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Name = "Authorization",
+        Type = SecuritySchemeType.ApiKey,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        In = ParameterLocation.Header,
+        Description = "Informe apenas o token JWT. O prefixo \"Bearer\" é adicionado automaticamente."
+    });
+
+    c.AddSecurityRequirement(new OpenApiSecurityRequirement
+    {
+        {
+            new OpenApiSecurityScheme
+            {
+                Reference = new OpenApiReference
+                {
+                    Type = ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
+            },
+            Array.Empty<string>()
+        }
+    });
+});
+
+// Adicionando o CustomLoggerProvider com configura��o personalizada
+builder.Logging.AddProvider(new CustomLoggerProvider(new CustomLoggerProviderConfiguration()
+{
+    LogLevel = LogLevel.Information,
+}));
+
+builder.Services.AddControllers().AddJsonOptions(options =>
+{
+    options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
+});
+
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
+    .AddEntityFrameworkStores<AppDataContext>()
+    .AddDefaultTokenProviders();
+
+// Auth JWT deve ser registrada DEPOIS do AddIdentity:
+// o AddIdentity define os esquemas padrão como cookie (Identity.Application) e,
+// se registrado por último, sobrescreve os defaults do JWT Bearer.
 var secret = builder.Configuration["JWT:SecretKey"] ?? throw new ArgumentNullException("JWT:SecretKey");
 builder.Services.AddAuthentication(options =>
 {
@@ -45,20 +92,6 @@ builder.Services.AddAuthentication(options =>
         };
     }
     );
-// Adicionando o CustomLoggerProvider com configura��o personalizada
-builder.Logging.AddProvider(new CustomLoggerProvider(new CustomLoggerProviderConfiguration()
-{
-    LogLevel = LogLevel.Information,
-}));
-
-builder.Services.AddControllers().AddJsonOptions(options =>
-{
-    options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
-});
-
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
-    .AddEntityFrameworkStores<AppDataContext>()
-    .AddDefaultTokenProviders();
 
 string mysqlConection = builder.Configuration.GetConnectionString("DefaultConnection")!;
 
