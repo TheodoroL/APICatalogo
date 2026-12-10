@@ -3,7 +3,7 @@ using System.Security.Claims;
 using APICatalogo.DTOS;
 using APICatalogo.Interface;
 using APICatalogo.Models;
-using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using JwtRegisteredClaimNames = Microsoft.IdentityModel.JsonWebTokens.JwtRegisteredClaimNames;
@@ -122,5 +122,16 @@ public class AuthController(
             AccessToken = new JwtSecurityTokenHandler().WriteToken(newAccessToken),
             refreshToken = newRefreshToken,
         });
+    }
+
+    [Authorize]
+    [HttpPost("Revoke/{username}")]
+    public async Task<ActionResult> Revoke(string username)
+    {
+        var user =  await _userManager.FindByNameAsync(username);
+        if (user == null) return BadRequest("invalid username");
+        user.RefresToken = "";
+        await _userManager.UpdateAsync(user);
+        return Ok();
     }
 }
