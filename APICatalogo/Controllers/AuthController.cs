@@ -100,8 +100,6 @@ public class AuthController(
 
         var principal = _tokenService.GetPrincipalFromExpiredToken(accessToken, _config);
 
-        if (principal == null)
-            return BadRequest("refreshtoken invalido");
         var username = principal.Identity!.Name;
 
         var user = await _userManager.FindByNameAsync(username!);
