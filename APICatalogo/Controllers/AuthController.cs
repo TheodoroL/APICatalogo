@@ -6,6 +6,7 @@ using APICatalogo.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using JwtRegisteredClaimNames = Microsoft.IdentityModel.JsonWebTokens.JwtRegisteredClaimNames;
 
 namespace APICatalogo.Controllers;
@@ -24,6 +25,19 @@ public class AuthController(
     private readonly UserManager<ApplicationUser> _userManager = userManager;
     private readonly RoleManager<IdentityRole> _roleManager = roleManager;
 
+    [HttpPost("AddUserRole")]
+    public async Task<ActionResult> AddUserRole(string email, string roleName)
+    {
+        var user = await _userManager.Users.SingleOrDefaultAsync(u => u.Email == email);
+        if (user == null) return BadRequest("invalid email");
+        
+        var result = await _userManager.AddToRoleAsync(user, roleName);
+        
+        if(!result.Succeeded) return StatusCode(StatusCodes.Status400BadRequest, new  Response { Status = "Error", Message = result.Errors.First().Description });
+     
+        return StatusCode(StatusCodes.Status200OK, new Response(){Status =  "Success", Message = $"Role {roleName} adicionado no usuario {email} com sucesso!"});
+    }
+    
     [HttpPost("Login")]
     public async Task<ActionResult> Login([FromBody] LoginDTO login)
     {
