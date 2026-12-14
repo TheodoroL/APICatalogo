@@ -25,6 +25,7 @@ public class AuthController(
     private readonly UserManager<ApplicationUser> _userManager = userManager;
     private readonly RoleManager<IdentityRole> _roleManager = roleManager;
 
+    [Authorize(Policy = "SuperAdminOnly")]
     [HttpPost("AddUserRole")]
     public async Task<ActionResult> AddUserRole(string email, string roleName)
     {
@@ -137,7 +138,7 @@ public class AuthController(
         });
     }
 
-    [Authorize]
+    [Authorize(Policy = "ExclusiveOnly")]
     [HttpPost("Revoke/{username}")]
     public async Task<ActionResult> Revoke(string username)
     {
@@ -148,7 +149,7 @@ public class AuthController(
         return Ok();
     }
 
-
+    [Authorize(Policy = "SuperAdminOnly")]
     [HttpPost("CreateRole")]
     public async Task<ActionResult> CreateRole(string roleName)
     {

@@ -19,6 +19,7 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
     private readonly IUnitOfWork _unitOfWork =  unitOfWork;
     //private readonly IMapper _mapper;
 
+    [Authorize]
     [HttpGet("LerArquivoConfiguracao")]
     public ActionResult<string> LerArquivoConfiguracao()
     {
@@ -28,9 +29,11 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
         return $"chave1 = {chave1}\nchave2 = {chave2}\nListaChave=> chcave2 = {listaChave2}";
     }
 
+    [Authorize]
     [HttpGet("usandoFromService/{nome}")]
     public ActionResult<string> GetSaudacao([FromServices] IMeuServicoe meuServico, string nome) => meuServico.Saudacao(nome);
-
+    
+    [Authorize]
     [HttpGet("semFromService/{nome}")]
     public ActionResult<string> GetSaudacaoSemFromService(IMeuServicoe meuServico, string nome) => meuServico.Saudacao(nome);
 
@@ -44,6 +47,7 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
         return ObterCategorias(categorias);
     }
 
+    [Authorize]
     [HttpGet("filter/nome/pagination")]
     public async Task<ActionResult<IEnumerable<CategoriaDTO>>> GetCategoriasFiltroNome([FromQuery] CategoriasFiltroNome categoriasFiltroNome)
     {
@@ -71,6 +75,7 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
         return Ok(categoriasDTO);
     }
 
+    [Authorize]
     [HttpGet("produtos")]
     public async Task<ActionResult> GetCategoriasProdutos() => Ok( await _unitOfWork.CategoriaRepository.GetCategoriasProdutosAsync());
 
@@ -95,7 +100,8 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
 
         return Ok(categoriaDTO);
     }
-
+    
+    [Authorize]
     [HttpPost]
     public async Task<ActionResult> PostCategoria(CategoriaDTO categoriaDTO)
     {
@@ -109,6 +115,7 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
         return new CreatedAtRouteResult("ObterCategoria", new { id = categoriaCriada.CategoriaId }, categoriaCriada.ToCategoriaDTO());
     }
 
+    [Authorize]
     [HttpPut("{id:int}")]
     public async Task<ActionResult> PutCategoria(int id, CategoriaDTO categoriaDTO)
     {
@@ -125,6 +132,7 @@ public class CategoriaController(IConfiguration configuration, IUnitOfWork unitO
 
 
     [HttpDelete("{id:int}")]
+    [Authorize(Policy = "AdminOnly")]
     public async Task<ActionResult<CategoriaDTO>> DeleteCategoria(int id)
     {
         var categoria = await _unitOfWork.CategoriaRepository.GetAsync(c => c.CategoriaId == id);

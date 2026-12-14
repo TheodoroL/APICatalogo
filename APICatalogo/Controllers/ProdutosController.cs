@@ -4,6 +4,7 @@ using APICatalogo.Interface;
 using APICatalogo.Models;
 using APICatalogo.Pagination;
 using AutoMapper;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
 using Newtonsoft.Json;
@@ -18,6 +19,7 @@ public class ProdutosController(IUnitOfWork unitOfWork, IMapper mapper) : Contro
     private readonly IMapper _mapper = mapper;
 
     [HttpGet("pagination")]
+    [Authorize(Policy = "UserOnly")]
     public async Task<ActionResult<IEnumerable<ProdutoDTO>>> GetProdutosPaginacaoAsync([FromQuery] ProdutoParameters produtosParameters)
     {
         var produtos = await _unitOfWork.ProdutoRepository.GetProdutosAsync(produtosParameters);
@@ -73,9 +75,9 @@ public class ProdutosController(IUnitOfWork unitOfWork, IMapper mapper) : Contro
 
         if (produto == null) return NotFound(new { message = "produto não encontrado" });
 
-        var produtoDTO = _mapper.Map<ProdutoDTO>(produto);
+        var produtoDto = _mapper.Map<ProdutoDTO>(produto);
 
-        return Ok(produtoDTO);
+        return Ok(produtoDto);
     }
 
 
