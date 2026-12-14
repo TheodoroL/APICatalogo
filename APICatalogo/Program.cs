@@ -71,6 +71,7 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
 // o AddIdentity define os esquemas padrão como cookie (Identity.Application) e,
 // se registrado por último, sobrescreve os defaults do JWT Bearer.
 var secret = builder.Configuration["JWT:SecretKey"] ?? throw new ArgumentNullException("JWT:SecretKey");
+
 builder.Services.AddAuthentication(options =>
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
@@ -92,12 +93,30 @@ builder.Services.AddAuthentication(options =>
         };
     }
     );
+builder.Services.AddAuthorization(options =>
+{
+    /*
+     * RequireRole - Exige que o usuário tenha uma determinada Role/Perfil para acessar um recurso protegido
+     * RequireClaim - Exige que o usuário tenha uma Claim especifica para acessar um recurso protegido
+     * Require - Permite definir uma expressão lambda  e com uma condição customizada para autorização
+     */
+    options.AddPolicy("AdminOnly", policy=> policy.RequireRole("Admin"));
+    options.AddPolicy("SuperAdminOnly", policy=> policy.RequireRole("Admin").RequireClaim("id", "user"));
+    options.AddPolicy("UserOnly", policy=> policy.RequireRole("User"));
+    options.AddPolicy("ExclusiveOnly", policy=> 
+        policy.RequireAssertion(context=>
+            context.User.HasClaim(claim=> 
+                claim is { Type: "id", Value: "user" } || context.User.IsInRole("SuperAdmin")
+            )
+        )
+    );
+});
 
-string mysqlConection = builder.Configuration.GetConnectionString("DefaultConnection")!;
+var mysqlConnection = builder.Configuration.GetConnectionString("DefaultConnection")!;
 
 builder.Services.AddDbContext<AppDataContext>(options =>
 {
-    options.UseMySQL(mysqlConection);
+    options.UseMySQL(mysqlConnection);
 });
 
 
@@ -121,6 +140,7 @@ builder.Services.AddControllers(options =>
 {
     options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
 }).AddNewtonsoftJson();
+
 
 
 var app = builder.Build();
